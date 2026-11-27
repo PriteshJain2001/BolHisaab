@@ -1,0 +1,11 @@
+services:
+  bolhisaab:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - bolhisaab_data:/app/backend/data
+    restart: unless-stopped
+
+volumes:
+  bolhisaab_data:
